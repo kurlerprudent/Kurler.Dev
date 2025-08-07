@@ -1,0 +1,38 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --firebase-primary: #FFA611;
+  --firebase-secondary: #F5820D;
+  --firebase-accent: #FFCB2B;
+  --firebase-dark: #4C403B;
+  --firebase-mid: #7B6668;
+  --firebase-light: #F5F5F5;
+  --firebase-white: #FFFFFF;
+}
+
+@layer base {
+  body {
+    @apply bg-gray-900 text-white;
+    font-family: "Inter", system-ui, sans-serif;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .firebase-gradient {
+    background: linear-gradient(135deg, var(--firebase-primary) 0%, var(--firebase-secondary) 100%);
+  }
+  
+  .clip-path-diagonal {
+    clip-path: polygon(0 0, 100% 0, 95% 100%, 0 100%);
+  }
+  
+  .clip-path-fan {
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  }
+}
